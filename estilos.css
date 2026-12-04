@@ -1,0 +1,51 @@
+/* Estilos generales y tipografía */
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background-color: #fafafa;
+    font-family: 'Roboto', sans-serif;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Justificación de textos largos */
+.justify-text {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    color: #37474f;
+}
+
+/* Ajuste del carrusel */
+.carousel.carousel-slider {
+    height: 360px !important;
+}
+
+.carousel-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 15%;
+}
+
+/* Igualar altura de las tarjetas de factores de riesgo */
+.tarjeta-factor {
+    min-height: 230px;
+    border-top: 4px solid #00695c;
+}
+
+.tarjeta-factor ul li {
+    margin-bottom: 8px;
+    color: #455a64;
+}
+
+/* Efecto suave en botones */
+.btn, .btn-large {
+    border-radius: 6px;
+    text-transform: none;
+    font-weight: 500;
+}

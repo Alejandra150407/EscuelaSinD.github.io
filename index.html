@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención Escolar - Uso de Drogas en México</title>
+    <!-- Importar Iconos de Google Material -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Importar CSS de Materialize (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <!-- Enlace a nuestra hoja de estilos personalizada -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y BARRA DE NAVEGACIÓN (Navbar) -->
+    <header>
+        <nav class="teal darken-3">
+            <div class="nav-wrapper container">
+                <a href="#" class="brand-logo"><i class="material-icons left">health_and_safety</i>CECyTEM Seguro</a>
+                <ul id="nav-mobile" class="right hide-on-med-and-down">
+                    <li><a href="#panorama">Panorama</a></li>
+                    <li><a href="#causas">Causas y Efectos</a></li>
+                    <li><a href="#solucion">Solución Propuesta</a></li>
+                    <li><a href="#autoevaluacion">Test Rápido</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN 1: CARRUSEL INFORMATIVO -->
+        <section class="carousel carousel-slider center" id="carrusel-inicio">
+            <div class="carousel-item teal darken-2 white-text" href="#one!">
+                <h2>Prevención del Consumo de Drogas en Escuelas</h2>
+                <p class="flow-text">El 25.1% de los estudiantes de bachillerato en México han probado alguna sustancia. ¡Infórmate y actúa!</p>
+                <a class="btn waves-effect white teal-text text-darken-3" href="#solucion">Ver Propuesta de Solución</a>
+            </div>
+            <div class="carousel-item blue-grey darken-3 white-text" href="#two!">
+                <h2>Entorno Seguro en el CECyTEM</h2>
+                <p class="flow-text">El Estado de México ocupa el 3er lugar nacional (21.1%). La prevención empieza en nuestra comunidad escolar.</p>
+            </div>
+            <div class="carousel-item indigo darken-3 white-text" href="#three!">
+                <h2>No Estás Solo</h2>
+                <p class="flow-text">Conoce las líneas de apoyo confidenciales y fortalece tu bienestar emocional y académico.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: IDENTIFICACIÓN DEL PROBLEMA Y TABLA DE DATOS (Grid + Table) -->
+        <section id="panorama" class="container section">
+            <h3 class="center-align teal-text text-darken-3">1. Panorama y Problemática Escolar</h3>
+            <p class="justify-text">
+                De acuerdo con la Encuesta Nacional de Consumo de Drogas en Estudiantes (ENCODE) y datos de la ENCODAT 2025, el consumo de sustancias afecta directamente a jóvenes de secundaria (12.5%) y se duplica en bachillerato (25.1%). En planteles como el CECyTEM, la exposición a la venta y consumo dentro o fuera de las instalaciones representa un riesgo real para el rendimiento académico y la salud integral.
+            </p>
+
+            <div class="row">
+                <!-- Columna izquierda: Tabla resumen -->
+                <div class="col s12 m7">
+                    <div class="card-panel">
+                        <h5 class="teal-text text-darken-2"><i class="material-icons left">bar_chart</i>Datos Clave (ENCODE / ENCODAT)</h5>
+                        <table class="striped highlight responsive-table">
+                            <thead>
+                                <tr>
+                                    <th>Aspecto Evaluado</th>
+                                    <th>Dato Clave</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sustancia más usada</td>
+                                    <td>Marihuana (10.6%), Inhalables (5.8%), Cocaína (3.3%)</td>
+                                </tr>
+                                <tr>
+                                    <td>Edad de inicio</td>
+                                    <td>Principalmente entre 13 y 15 años</td>
+                                </tr>
+                                <tr>
+                                    <td>Consumo en Edo. de México</td>
+                                    <td>21.1% (3er lugar nacional tras CDMX y Q. Roo)</td>
+                                </tr>
+                                <tr>
+                                    <td>Causa #1</td>
+                                    <td>Influencia del entorno, curiosidad y fácil acceso</td>
+                                </tr>
+                                <tr>
+                                    <td>Consecuencia inmediata</td>
+                                    <td>Bajo rendimiento, ausentismo y deserción escolar</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Card con botón interactivo (Funcionalidad JS #1) -->
+                <div class="col s12 m5">
+                    <div class="card teal lighten-5">
+                        <div class="card-content">
+                            <span class="card-title teal-text text-darken-4"><i class="material-icons left">warning</i>Riesgos en la Salud</span>
+                            <p>El consumo en la adolescencia daña el cerebro en desarrollo, afecta órganos vitales (pulmones, hígado, corazón) e incrementa el riesgo de ansiedad, depresión y adicción.</p>
+                            <br>
+                            <p><strong>¿Sabías qué?</strong> Aunque en adolescentes de 12 a 17 años la marihuana bajó de 5.3% a 3.7% en 2025, el fácil acceso sigue siendo un peligro latente.</p>
+                        </div>
+                        <div class="card-action">
+                            <!-- Botón que abre el Modal 1 con información detallada -->
+                            <a class="waves-effect waves-light btn teal darken-2 modal-trigger" href="#modal-consecuencias">
+                                <i class="material-icons left">info</i>Ver Consecuencias Detalladas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CAUSAS PRINCIPALES (Cards en Grid) -->
+        <section id="causas" class="grey lighten-4 section">
+            <div class="container">
+                <h3 class="center-align teal-text text-darken-3">2. Factores de Riesgo</h3>
+                <div class="row">
+                    <!-- Card 1: Familiares -->
+                    <div class="col s12 m4">
+                        <div class="card hoverable tarjeta-factor">
+                            <div class="card-content">
+                                <span class="card-title"><i class="material-icons left red-text">home</i>Factores Familiares</span>
+                                <ul class="browser-default">
+                                    <li>Falta de comunicación o supervisión.</li>
+                                    <li>Consumo de sustancias en familiares.</li>
+                                    <li>Violencia o desintegración familiar.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2: Escolares y Sociales -->
+                    <div class="col s12 m4">
+                        <div class="card hoverable tarjeta-factor">
+                            <div class="card-content">
+                                <span class="card-title"><i class="material-icons left orange-text">school</i>Influencia Escolar</span>
+                                <ul class="browser-default">
+                                    <li>Presión de amigos y curiosidad.</li>
+                                    <li>Fácil acceso dentro o cerca de la escuela.</li>
+                                    <li>Baja percepción del riesgo real.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3: Emocionales -->
+                    <div class="col s12 m4">
+                        <div class="card hoverable tarjeta-factor">
+                            <div class="card-content">
+                                <span class="card-title"><i class="material-icons left blue-text">psychology</i>Factores Emocionales</span>
+                                <ul class="browser-default">
+                                    <li>Baja autoestima, ansiedad o depresión.</li>
+                                    <li>Desmotivación académica.</li>
+                                    <li>Falta de información veraz.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: PROPUESTA DE SOLUCIÓN (Con botones que abren ventanas de info - JS) -->
+        <section id="solucion" class="container section">
+            <h3 class="center-align teal-text text-darken-3">3. Propuesta de Solución Integral</h3>
+            <p class="center-align">Para erradicar el problema en nuestra comunidad escolar (CECyTEM), proponemos actuar en tres ejes fundamentales:</p>
+            
+            <div class="row center-align">
+                <div class="col s12 m4">
+                    <div class="card-panel white z-depth-2">
+                        <i class="material-icons large teal-text">security</i>
+                        <h5>Vigilancia y Seguridad</h5>
+                        <p>Control de accesos y rondines preventivos en el perímetro escolar para evitar la venta de sustancias.</p>
+                        <!-- Botón JS que carga contenido dinámico en el Modal de Soluciones -->
+                        <button class="btn waves-effect waves-light teal darken-1 btn-solucion" data-tipo="seguridad">
+                            Ver Plan de Acción
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card-panel white z-depth-2">
+                        <i class="material-icons large indigo-text">support_agent</i>
+                        <h5>Apoyo Psicológico</h5>
+                        <p>Tutorías confidenciales y canalización emocional para alumnos con ansiedad, depresión o problemas familiares.</p>
+                        <button class="btn waves-effect waves-light indigo darken-1 btn-solucion" data-tipo="psicologia">
+                            Ver Plan de Acción
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card-panel white z-depth-2">
+                        <i class="material-icons large orange-text text-darken-2">campaign</i>
+                        <h5>Talleres y Deporte</h5>
+                        <p>Información científica real sobre daños neuronales y fomento de actividades culturales y deportivas.</p>
+                        <button class="btn waves-effect waves-light orange darken-2 btn-solucion" data-tipo="talleres">
+                            Ver Plan de Acción
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: FUNCIONALIDAD JS #2 (Simulador / Test de Detección de Riesgo) -->
+        <section id="autoevaluacion" class="teal lighten-5 section">
+            <div class="container">
+                <h4 class="center-align teal-text text-darken-4">4. Evaluador Rápido de Entorno y Prevención</h4>
+                <p class="center-align">Responde estas 3 preguntas rápidas para recibir una recomendación personalizada:</p>
+                <div class="card-panel white">
+                    <form id="form-evaluacion">
+                        <p><strong>1. ¿Sientes presión de tus amigos o entorno para probar sustancias?</strong></p>
+                        <p>
+                            <label><input name="p1" type="radio" value="2" required /><span>Sí, frecuentemente</span></label><br>
+                            <label><input name="p1" type="radio" value="1" /><span>A veces</span></label><br>
+                            <label><input name="p1" type="radio" value="0" /><span>No, nunca</span></label>
+                        </p>
+
+                        <p><strong>2. ¿Has notado estrés, ansiedad o bajón en tus calificaciones recientemente?</strong></p>
+                        <p>
+                            <label><input name="p2" type="radio" value="2" required /><span>Sí, bastante</span></label><br>
+                            <label><input name="p2" type="radio" value="1" /><span>Un poco</span></label><br>
+                            <label><input name="p2" type="radio" value="0" /><span>No, me siento bien</span></label>
+                        </p>
+
+                        <p><strong>3. ¿Tienes confianza para hablar de tus problemas con tu familia o tutores escolares?</strong></p>
+                        <p>
+                            <label><input name="p3" type="radio" value="2" required /><span>No tengo con quién hablar</span></label><br>
+                            <label><input name="p3" type="radio" value="1" /><span>Me cuesta trabajo hacerlo</span></label><br>
+                            <label><input name="p3" type="radio" value="0" /><span>Sí, tengo buena comunicación</span></label>
+                        </p>
+
+                        <button class="btn waves-effect waves-light teal darken-3" type="submit">
+                            <i class="material-icons right">send</i>Obtener Recomendación
+                        </button>
+                    </form>
+                    <!-- Contenedor donde JS mostrará el resultado -->
+                    <div id="resultado-test" class="card-panel hide" style="margin-top: 20px;"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VENTANAS EMERGENTES (MODALS) -->
+    <!-- Modal 1: Consecuencias -->
+    <div id="modal-consecuencias" class="modal">
+        <div class="modal-content">
+            <h4 class="teal-text text-darken-3">Impacto Integral del Consumo en Estudiantes</h4>
+            <ul class="collection">
+                <li class="collection-item"><strong>Ámbito Escolar:</strong> Dificultad de concentración, bajo promedio, peleas, ausentismo y deserción.</li>
+                <li class="collection-item"><strong>Salud Física y Mental:</strong> Daño irreversible al sistema nervioso (especialmente por inhalables), afectación pulmonar/cardíaca e ideación suicida.</li>
+                <li class="collection-item"><strong>Ámbito Social:</strong> Conflictos familiares, aislamiento y riesgo de reclutamiento por grupos delictivos.</li>
+            </ul>
+        </div>
+        <div class="modal-footer">
+            <a href="#!" class="modal-close waves-effect waves-green btn-flat">Cerrar</a>
+        </div>
+    </div>
+
+    <!-- Modal 2: Ventana dinámica alimentada por JavaScript -->
+    <div id="modal-dinamico" class="modal">
+        <div class="modal-content">
+            <h4 id="modal-titulo" class="teal-text text-darken-3">Título de la Solución</h4>
+            <p id="modal-descripcion" class="flow-text" style="font-size: 1.1rem;"></p>
+        </div>
+        <div class="modal-footer">
+            <a href="#!" class="modal-close waves-effect waves-teal btn teal white-text">Entendido</a>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (Footer) -->
+    <footer class="page-footer teal darken-4">
+        <div class="container">
+            <div class="row">
+                <div class="col l6 s12">
+                    <h5 class="white-text">Proyecto Escolar - Prevención de Adicciones</h5>
+                    <p class="grey-text text-lighten-4">Información basada en la Encuesta Nacional de Consumo de Drogas en Estudiantes (ENCODE) y ENCODAT 2025.</p>
+                </div>
+                <div class="col l4 offset-l2 s12">
+                    <h5 class="white-text">Líneas de Ayuda</h5>
+                    <ul>
+                        <li><a class="grey-text text-lighten-3" href="#!">Línea de la Vida: 800 911 2000</a></li>
+                        <li><a class="grey-text text-lighten-3" href="#!">Orientación Escolar CECyTEM</a></li>
+                        <li><button id="btn-alerta-ayuda" class="btn-small amber darken-3 black-text" style="margin-top:8px;">Contacto Urgente</button></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">
+                © 2026 Comunidad Estudiantil CECyTEM - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+
+    <!-- Importar JS de Materialize y nuestro archivo script.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
